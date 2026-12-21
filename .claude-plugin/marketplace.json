@@ -1,0 +1,14 @@
+{
+  "name": "session-status",
+  "owner": {
+    "name": "Ahmet Atay"
+  },
+  "description": "Above the prompt: model, effort, context %, cost, rate limits. Below it: directory, branch, worktree or main",
+  "plugins": [
+    {
+      "name": "session-status",
+      "source": "./",
+      "description": "Above the prompt: model, effort, context %, cost, rate limits. Below it: directory, branch, worktree or main"
+    }
+  ]
+}

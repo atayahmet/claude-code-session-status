@@ -1,0 +1,9 @@
+{
+  "name": "session-status",
+  "version": "0.4.0",
+  "description": "Above the prompt: model, effort, context %, cost, rate limits. Below it: directory, branch, worktree or main",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Ahmet Atay"
+  }
+}
