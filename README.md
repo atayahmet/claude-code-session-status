@@ -22,6 +22,3 @@ claude plugin install session-status --marketplace atayahmet/claude-code-session
 
 In the desktop app: click + next to the prompt box, then Plugins, Add marketplace with
 `atayahmet/claude-code-session-status`, then Add plugin.
-
-This repository is private. You need an invitation on GitHub and a git credential for github.com
-on your computer (an SSH key, or `gh auth login` then `gh auth setup-git`).
