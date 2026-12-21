@@ -11,17 +11,17 @@ A Claude Code mod that keeps the state of your session on screen.
 At the prompt of a terminal session:
 
 ```
-/plugin install session-status --marketplace atayahmet/session-status
+/plugin install session-status --marketplace atayahmet/claude-code-session-status
 ```
 
 From a shell:
 
 ```
-claude plugin install session-status --marketplace atayahmet/session-status
+claude plugin install session-status --marketplace atayahmet/claude-code-session-status
 ```
 
 In the desktop app: click + next to the prompt box, then Plugins, Add marketplace with
-`atayahmet/session-status`, then Add plugin.
+`atayahmet/claude-code-session-status`, then Add plugin.
 
 This repository is private. You need an invitation on GitHub and a git credential for github.com
 on your computer (an SSH key, or `gh auth login` then `gh auth setup-git`).
